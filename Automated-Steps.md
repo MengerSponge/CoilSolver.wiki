@@ -4,10 +4,10 @@ After you build and verify your model (following the instructions in [[Workflow]
 * For each element in scalar potential basis file:
     * Assign Σlm to coil surface for mfnc and mfnc2
     * Solve solution 1 (mfnc and mfnc2 **only**)
-    * planeContour
+    * [planeContour](planeContour.m)
     * switch off model's coil surface geometry (via parameter)
-    * insertContours
-    * energizeContours
+    * [insertContours](insertContours.m)
+    * [energizeContours](energizeContours.m)
     * Run Solution 2 (mf and mfnc3)
     * Extract integral of Vm3*Σlm for each element of basis (120 elements, by default)
     * deleteContours
